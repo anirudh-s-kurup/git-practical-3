@@ -1,4 +1,4 @@
-# Git Practical 3 - Version A
+# Git Practical 3 - Final Merged Version
 A simple Python greeting application demonstrating Git branching, pull requests, and conflict resolution.
 
 ## How to Run
