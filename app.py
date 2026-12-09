@@ -1,5 +1,8 @@
 def greet(name):
-    return f"Hello, {name}! Welcome to Git Practical 3."
+    if not name or not name.strip():
+        return "Hello, Guest! Welcome to Git Practical 3."
+    return f"Hello, {name.strip^(^)}! Welcome to Git Practical 3."
 
 if __name__ == "__main__":
-    print(greet("Developer"))
+    user_name = input("Enter your name: ")
+    print(greet(user_name))
